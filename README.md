@@ -1,48 +1,48 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050D08,20:0B2615,45:14532D,70:16A34A,100:86EFAC&height=280&section=header&text=TurtleLauncher&fontSize=62&fontColor=FFFFFF&fontAlign=50&fontAlignY=35&animation=fadeIn&desc=MINECRAFT%20JAVA%20EDITION%20%E2%80%A2%20ANDROID&descSize=16&descAlign=50&descAlignY=56" width="100%" alt="TurtleLauncher — Minecraft Java Edition for Android" />
+  <img src="TurtleLauncher/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="128" height="128" alt="Wurst Launcher — Minecraft Java Edition for Android" />
 </p>
 
-<h1 align="center">🐢 TurtleLauncher</h1>
+<h1 id="wurst-launcher" align="center">🔥 Wurst Launcher</h1>
 
 <p align="center">
   <strong>Your Minecraft. Your Device. Your Freedom.</strong>
   <br />
   A modern, customizable Minecraft: Java Edition launcher for Android.
   <br />
-  <sub>🚀 Unmatched performance · 🌿 Customize everything</sub>
+  <sub>🔥 Ember interface · 🎮 Mojo-style controls · 🔥 Customize everything</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/releases">
-    <img src="https://img.shields.io/badge/⬇_DOWNLOAD-LATEST_RELEASE-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download TurtleLauncher" />
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/releases/download/arena-apk-wurst/WurstLauncher-4.apk">
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD-LATEST_RELEASE-FF6B35?style=for-the-badge&logo=android&logoColor=white" alt="Download Wurst Launcher" />
   </a>
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/issues/new/choose">
-    <img src="https://img.shields.io/badge/🐛_REPORT-A_BUG-202820?style=for-the-badge&logo=github&logoColor=4ADE80" alt="Report a bug" />
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/issues/new/choose">
+    <img src="https://img.shields.io/badge/🐛_REPORT-A_BUG-201820?style=for-the-badge&logo=github&logoColor=FFBF69" alt="Report a bug" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/downloads/Endiq-jar/TurtleLauncher/total?style=flat-square&logo=github&label=Downloads&color=16A34A" alt="Total downloads" />
-  <img src="https://img.shields.io/github/v/release/Endiq-jar/TurtleLauncher?style=flat-square&logo=github&label=Release&color=22C55E" alt="Latest release" />
-  <img src="https://img.shields.io/github/stars/Endiq-jar/TurtleLauncher?style=flat-square&logo=github&label=Stars&color=4ADE80" alt="GitHub stars" />
-  <img src="https://img.shields.io/github/forks/Endiq-jar/TurtleLauncher?style=flat-square&logo=git&label=Forks&color=15803D" alt="GitHub forks" />
+  <img src="https://img.shields.io/github/downloads/govindjaatking-jpg/Wurst-launcher-/total?style=flat-square&logo=github&label=Downloads&color=FF6B35" alt="Total downloads" />
+  <img src="https://img.shields.io/badge/Release-Wurst_4-FFBF69?style=flat-square&logo=github" alt="Wurst release 4" />
+  <img src="https://img.shields.io/github/stars/govindjaatking-jpg/Wurst-launcher-?style=flat-square&logo=github&label=Stars&color=FFBF69" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/forks/govindjaatking-jpg/Wurst-launcher-?style=flat-square&logo=git&label=Forks&color=D94822" alt="GitHub forks" />
   <br />
-  <img src="https://img.shields.io/github/license/Endiq-jar/TurtleLauncher?style=flat-square&label=License&color=16A34A" alt="License" />
+  <img src="https://img.shields.io/github/license/govindjaatking-jpg/Wurst-launcher-?style=flat-square&label=License&color=FF6B35" alt="License" />
   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android platform" />
-  <img src="https://img.shields.io/github/last-commit/Endiq-jar/TurtleLauncher?style=flat-square&logo=github&label=Last%20commit&color=166534" alt="Last commit" />
+  <img src="https://img.shields.io/github/last-commit/govindjaatking-jpg/Wurst-launcher-?style=flat-square&logo=github&label=Last%20commit&color=D94822" alt="Last commit" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Endiq-jar">
-    <img src="https://img.shields.io/badge/DEVELOPER-ENDIQ-166534?style=for-the-badge&logo=github&logoColor=white" alt="Developer Endiq" />
+    <img src="https://img.shields.io/badge/DEVELOPER-ENDIQ-D94822?style=for-the-badge&logo=github&logoColor=white" alt="Developer Endiq" />
   </a>
-  <a href="https://github.com/Endiq-jar/TurtleLauncher">
-    <img src="https://img.shields.io/badge/OPEN_SOURCE-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Open source repository" />
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-">
+    <img src="https://img.shields.io/badge/OPEN_SOURCE-FFBF69?style=for-the-badge&logo=github&logoColor=white" alt="Open source repository" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:14532D,50:22C55E,100:86EFAC&height=3&section=header" width="70%" alt="" />
+  <hr width="70%" />
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@
 ## ✦ Navigation
 
 <p align="center">
-  <a href="#-about-turtlelauncher">About</a> ·
+  <a href="#-about-wurst-launcher">About</a> ·
   <a href="#-features">Features</a> ·
   <a href="#%EF%B8%8F-screenshots">Screenshot</a> ·
   <a href="#-installation">Installation</a>
@@ -67,29 +67,29 @@
 
 ---
 
-## 🌿 About TurtleLauncher
+## 🔥 About Wurst Launcher
 
-TurtleLauncher is an Android launcher for **Minecraft: Java Edition**, developed by **[Endiq](https://github.com/Endiq-jar)**.
+Wurst Launcher is an Android launcher for **Minecraft: Java Edition**, based on the open-source [TurtleLauncher project](https://github.com/Endiq-jar/TurtleLauncher) developed by **[Endiq](https://github.com/Endiq-jar)**.
 
-Inspired by the possibilities of open-source Minecraft launchers, TurtleLauncher aims to bring a customizable, feature-rich Java Edition experience to Android devices.
+Inspired by the possibilities of open-source Minecraft launchers, Wurst Launcher aims to bring a customizable, feature-rich Java Edition experience to Android devices.
 
-From instance management and mod loaders to renderer options, Java runtimes, account management, and mobile-focused tools, TurtleLauncher brings together the features Minecraft players need in one place.
+From instance management and mod loaders to renderer options, Java runtimes, account management, and mobile-focused tools, Wurst Launcher brings together the features Minecraft players need in one place.
 
 ### ⚔️ Our vision
 
 - 🎮 Make Minecraft: Java Edition more accessible on Android.
-- 🌿 Deliver a clean, customizable launcher experience.
+- 🔥 Deliver a clean, customizable launcher experience.
 - 🧩 Support modded Minecraft and multiple game configurations.
 - ⚡ Provide useful performance and runtime controls.
 - 🛠️ Give players greater control over their installations.
-- 💚 Build an open-source project that can grow with its community.
+- 🧡 Build an open-source project that can grow with its community.
 
 <p align="center">
-  <img src="1.jpg" width="92%" alt="TurtleLauncher main interface and Minecraft launcher preview" />
+  <img src="TurtleLauncher/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="128" height="128" alt="Wurst Launcher emblem" />
 </p>
 
 <p align="center">
-  <sub>Explore the world of TurtleLauncher.</sub>
+  <sub>Explore the world of Wurst Launcher.</sub>
 </p>
 
 ---
@@ -98,8 +98,8 @@ From instance management and mod loaders to renderer options, Java runtimes, acc
 
 ### 🎨 Modern interface
 
-- Material Design 3 interface.
-- Dynamic themes and accent colors.
+- Ember interface: warm charcoal, orange and amber.
+- Wurst artwork on the launcher, home, splash and About screens.
 - Dark mode.
 - Smooth animations and screen transitions.
 - Responsive phone and tablet layouts.
@@ -182,7 +182,7 @@ Authentication availability and requirements depend on the selected provider and
 
 ### 🔓 Optional Shizuku support
 
-TurtleLauncher can use Shizuku-compatible functionality on supported Android devices.
+Wurst Launcher can use Shizuku-compatible functionality on supported Android devices.
 
 Depending on the device, Android version, permissions, and implementation, this can include:
 
@@ -194,11 +194,13 @@ Depending on the device, Android version, permissions, and implementation, this 
 - System logcat access for diagnostics.
 - Compatibility with Shizuku and Sui.
 
-**Shizuku is optional.** Its availability and the permissions it can grant depend on Android restrictions, setup, and device configuration. TurtleLauncher can be used without it.
+**Shizuku is optional.** Its availability and the permissions it can grant depend on Android restrictions, setup, and device configuration. Wurst Launcher can be used without it.
 
 ### 🎨 Customization and in-game tools
 
 - Custom launcher backgrounds.
+- Mojo-style default controls and a separately selectable Mojo preset.
+- Existing customized control layouts are preserved on upgrade.
 - UI scaling.
 - Animation controls.
 - Performance profiles.
@@ -213,24 +215,24 @@ The in-game Dark Mode resource pack is intended to darken supported menus, butto
 ## 🖼️ Screenshots
 
 <p align="center">
-  <em>A look inside the TurtleLauncher experience.</em>
+  <em>Wurst artwork and interface updates.</em>
 </p>
 
 <p align="center">
-  <img src="1.jpg" width="90%" alt="TurtleLauncher screenshot" />
+  <img src="TurtleLauncher/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="128" height="128" alt="Wurst Launcher emblem" />
 </p>
 
 <p align="center">
-  <sub>More screenshots can be added here as the interface evolves.</sub>
+  <sub>Wurst interface screenshots will be added here; the artwork shown is the current Wurst emblem.</sub>
 </p>
 
 ## 📥 Installation
 
 ### Option 1 — Download a release
 
-1. Open the [TurtleLauncher Releases](https://github.com/Endiq-jar/TurtleLauncher/releases) page.
-2. Select the release you want to install.
-3. Download the APK asset provided by that release.
+1. Download [WurstLauncher-4.apk directly](https://github.com/govindjaatking-jpg/Wurst-launcher-/releases/download/arena-apk-wurst/WurstLauncher-4.apk).
+2. The file is a standalone APK; no Actions ZIP extraction is needed.
+3. The [release page](https://github.com/govindjaatking-jpg/Wurst-launcher-/releases/tag/arena-apk-wurst) includes the SHA-256 checksum.
 4. Open the downloaded APK on your Android device.
 5. Follow Android's installation prompts.
 
@@ -240,7 +242,7 @@ Only install APKs from sources you trust. Review release notes and verify availa
 
 Developers can explore the repository and its build configuration:
 
-1. Open the [TurtleLauncher repository](https://github.com/Endiq-jar/TurtleLauncher).
+1. Open the [Wurst Launcher repository](https://github.com/govindjaatking-jpg/Wurst-launcher-).
 2. Read the project's build instructions and Gradle configuration.
 3. Install the required Android development tools and compatible JDK.
 4. Build using the project's documented Gradle tasks.
@@ -252,7 +254,7 @@ The exact build commands and requirements depend on the current repository confi
 
 ## 🧰 Built With
 
-TurtleLauncher uses technologies and projects from the Android, Java, and Minecraft ecosystems.
+Wurst Launcher uses technologies and projects from the Android, Java, and Minecraft ecosystems.
 
 | Technology | Purpose |
 |---|---|
@@ -277,7 +279,7 @@ Their inclusion does not imply that every component is enabled on every device o
 
 ## 🎯 Project goals
 
-TurtleLauncher aims to continually improve:
+Wurst Launcher aims to continually improve:
 
 - ⚡ Faster launcher startup.
 - 🧠 Efficient memory use.
@@ -286,7 +288,7 @@ TurtleLauncher aims to continually improve:
 - 🛡️ Stable launches and clearer crash diagnostics.
 - 🧩 Better mod-loader and renderer compatibility.
 - 📱 A consistent mobile user experience.
-- 🌿 A maintainable and extensible codebase.
+- 🔥 A maintainable and extensible codebase.
 
 These are development goals, not guarantees of a particular FPS, launch time, temperature, or battery life.
 
@@ -307,7 +309,7 @@ These are development goals, not guarantees of a particular FPS, launch time, te
 - [x] mclo.gs integration.
 - [ ] Cloud Sync.
 - [x] Skin and Cape Manager.
-- [x] Turtle Client integration.
+- [x] Turtle Client integration (optional Modrinth mod).
 - [x] Real EGL implementation replacing OSMesa.
 - [x] Shizuku support.
 - [x] Beryllium integration.
@@ -320,25 +322,25 @@ These are development goals, not guarantees of a particular FPS, launch time, te
 ## ❓ FAQ
 
 <details>
-  <summary><strong>🛡️ Is TurtleLauncher safe?</strong></summary>
+  <summary><strong>🛡️ Is Wurst Launcher safe?</strong></summary>
 
-  TurtleLauncher is an open-source project. You can inspect its source code and report potential security issues through GitHub. No software can be guaranteed completely risk-free.
+  Wurst Launcher is an open-source project. You can inspect its source code and report potential security issues through GitHub. No software can be guaranteed completely risk-free.
 
   Download releases only from sources you trust.
 
 </details>
 
 <details>
-  <summary><strong>💚 Is TurtleLauncher free?</strong></summary>
+  <summary><strong>🧡 Is Wurst Launcher free?</strong></summary>
 
-  TurtleLauncher is distributed as an open-source project under the license specified in this repository. Check the official release page for downloads.
+  Wurst Launcher is distributed as an open-source project under the license specified in this repository. Check the official release page for downloads.
 
 </details>
 
 <details>
-  <summary><strong>🧩 Does TurtleLauncher support Minecraft mods?</strong></summary>
+  <summary><strong>🧩 Does Wurst Launcher support Minecraft mods?</strong></summary>
 
-  TurtleLauncher includes support for selected mod loaders and content-management workflows. Compatibility depends on the Minecraft version, loader, mod, runtime, and graphics environment.
+  Wurst Launcher includes support for selected mod loaders and content-management workflows. Compatibility depends on the Minecraft version, loader, mod, runtime, and graphics environment.
 
 </details>
 
@@ -350,7 +352,7 @@ These are development goals, not guarantees of a particular FPS, launch time, te
 </details>
 
 <details>
-  <summary><strong>📱 Does TurtleLauncher work on every Android device?</strong></summary>
+  <summary><strong>📱 Does Wurst Launcher work on every Android device?</strong></summary>
 
   No launcher can guarantee compatibility with every device. Results depend on Android version, CPU architecture, available memory, graphics drivers, renderer, and game configuration.
 
@@ -366,7 +368,7 @@ These are development goals, not guarantees of a particular FPS, launch time, te
 <details>
   <summary><strong>🔐 Do I need a Microsoft account?</strong></summary>
 
-  TurtleLauncher lists Microsoft, offline, Battly, and Ely.by account workflows. The requirements depend on the selected account provider and the current implementation. Offline accounts do not grant ownership of paid Minecraft features or bypass official authentication requirements.
+  Wurst Launcher lists Microsoft, offline, Battly, and Ely.by account workflows. The requirements depend on the selected account provider and the current implementation. Offline accounts do not grant ownership of paid Minecraft features or bypass official authentication requirements.
 
 </details>
 
@@ -381,7 +383,7 @@ These are development goals, not guarantees of a particular FPS, launch time, te
   - Steps to reproduce the problem.
   - Relevant launch or crash logs.
 
-  **[Open GitHub Issues →](https://github.com/Endiq-jar/TurtleLauncher/issues)**
+  **[Open GitHub Issues →](https://github.com/govindjaatking-jpg/Wurst-launcher-/issues)**
 
 </details>
 
@@ -412,11 +414,11 @@ Contributions, bug reports, compatibility reports, documentation improvements, a
 Please keep changes focused and include relevant testing information where possible.
 
 <p align="center">
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/issues">
-    <img src="https://img.shields.io/badge/REPORT_A_BUG-166534?style=for-the-badge&logo=github" alt="Report a bug" />
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/issues">
+    <img src="https://img.shields.io/badge/REPORT_A_BUG-D94822?style=for-the-badge&logo=github" alt="Report a bug" />
   </a>
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/network/members">
-    <img src="https://img.shields.io/badge/CONTRIBUTE-22C55E?style=for-the-badge&logo=git" alt="Contribute" />
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/network/members">
+    <img src="https://img.shields.io/badge/CONTRIBUTE-FFBF69?style=for-the-badge&logo=git" alt="Contribute" />
   </a>
 </p>
 
@@ -424,19 +426,19 @@ Please keep changes focused and include relevant testing information where possi
 
 ## 📄 License
 
-TurtleLauncher is identified in this project's documentation as licensed under **GNU General Public License v3.0 (GPL-3.0)**.
+Wurst Launcher is identified in this project's documentation as licensed under **GNU General Public License v3.0 (GPL-3.0)**.
 
-See the repository's [`LICENSE`](https://github.com/Endiq-jar/TurtleLauncher) file for the exact license terms.
+See the repository's [`LICENSE`](LICENSE) file for the exact license terms.
 
 ---
 
-## 💚 Credits and acknowledgements
+## 🧡 Credits and acknowledgements
 
-TurtleLauncher builds on ideas, technologies, and open-source work from the Minecraft and Android communities.
+Wurst Launcher builds on ideas, technologies, and open-source work from the Minecraft and Android communities.
 
 Projects and technologies acknowledged by this README include:
 
-- TurtleLauncher.
+- [TurtleLauncher / Endiq](https://github.com/Endiq-jar/TurtleLauncher), the upstream project.
 - HMCL.
 - Boardwalk.
 - OpenJDK.
@@ -459,15 +461,15 @@ Third-party names and projects belong to their respective owners. Their inclusio
 
 ## ⚠️ Disclaimer
 
-TurtleLauncher is an independent open-source project and is **not affiliated with, endorsed by, or sponsored by Mojang Studios or Microsoft**, unless explicitly stated otherwise by those companies.
+Wurst Launcher is an independent open-source project and is **not affiliated with, endorsed by, or sponsored by Mojang Studios or Microsoft**, unless explicitly stated otherwise by those companies.
 
 Minecraft is a trademark of Mojang Studios. All relevant trademarks belong to their respective owners.
 
-TurtleLauncher does not grant ownership of Minecraft. Users are responsible for complying with applicable software licenses and the terms of the services they use.
+Wurst Launcher does not grant ownership of Minecraft. Users are responsible for complying with applicable software licenses and the terms of the services they use.
 
 ---
 
-## 💚 Help grow TurtleLauncher
+## 🧡 Help grow Wurst Launcher
 
 <p align="center">
   <em>「 A small contribution today can create a whole new world tomorrow. 」</em>
@@ -478,27 +480,27 @@ TurtleLauncher does not grant ownership of Minecraft. Users are responsible for 
 </p>
 
 <p align="center">
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/stargazers">
-    <img src="https://img.shields.io/badge/⭐_STAR-HELP_US_GROW-166534?style=for-the-badge&logo=github" alt="Star TurtleLauncher" />
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/stargazers">
+    <img src="https://img.shields.io/badge/⭐_STAR-HELP_US_GROW-D94822?style=for-the-badge&logo=github" alt="Star Wurst Launcher" />
   </a>
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/releases">
-    <img src="https://img.shields.io/badge/⚔️_YOUR_ADVENTURE-DOWNLOAD-22C55E?style=for-the-badge&logo=android" alt="Download TurtleLauncher" />
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/releases/download/arena-apk-wurst/WurstLauncher-4.apk">
+    <img src="https://img.shields.io/badge/⚔️_YOUR_ADVENTURE-DOWNLOAD-FFBF69?style=for-the-badge&logo=android" alt="Download Wurst Launcher" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/issues">Report a bug</a>
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/issues">Report a bug</a>
   ·
-  <a href="https://github.com/Endiq-jar/TurtleLauncher/network/members">Contribute</a>
+  <a href="https://github.com/govindjaatking-jpg/Wurst-launcher-/network/members">Contribute</a>
   ·
   <a href="https://github.com/Endiq-jar">More projects by Endiq</a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:14532D,50:22C55E,100:86EFAC&height=3&section=footer" width="80%" alt="" />
+  <hr width="80%" />
 </p>
 
-<h2 align="center">🐢 Thanks for visiting TurtleLauncher!</h2>
+<h2 align="center">🔥 Thanks for visiting Wurst Launcher!</h2>
 
 <p align="center">
   <strong>One launcher. Endless possibilities.</strong>
@@ -507,7 +509,7 @@ TurtleLauncher does not grant ownership of Minecraft. Users are responsible for 
 
 <p align="center">
   <sub>
-    Made with 💚 by <a href="https://github.com/Endiq-jar">Endiq</a>
+    Made with 🧡 by <a href="https://github.com/Endiq-jar">Endiq</a>
     and the open-source community.
   </sub>
   <br />
@@ -515,11 +517,11 @@ TurtleLauncher does not grant ownership of Minecraft. Users are responsible for 
 </p>
 
 <p align="center">
-  <a href="#turtlelauncher">
-    <img src="https://img.shields.io/badge/⬆_BACK_TO_TOP-RETURN_TO_THE_BEGINNING-14532D?style=for-the-badge" alt="Back to top" />
+  <a href="#wurst-launcher">
+    <img src="https://img.shields.io/badge/⬆_BACK_TO_TOP-RETURN_TO_THE_BEGINNING-201820?style=for-the-badge" alt="Back to top" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:86EFAC,35:22C55E,70:14532D,100:050D08&height=160&section=footer" width="100%" alt="" />
+  <hr width="100%" />
 </p>
