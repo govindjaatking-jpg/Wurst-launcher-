@@ -103,6 +103,15 @@ assert "StandardCopyOption.REPLACE_EXISTING" in copy and "Wurst-Mojo.json" in co
 assert "copy.remove(\"scaledAt\")" in copy and "remove(\"fileName\")" in copy
 paths = (JAVA / "com/endiq/turtlelauncher/utils/path/PathManager.kt").read_text()
 assert 'LEGACY_GAME_FOLDER = "TurtleLauncher"' in paths and 'games/$LEGACY_GAME_FOLDER' in paths
+versions = (JAVA / "com/endiq/turtlelauncher/feature/version/VersionsManager.kt").read_text()
+metadata = (JAVA / "com/endiq/turtlelauncher/feature/version/VersionMetadataPath.kt").read_text()
+assert "VersionMetadataPath.resolve(folder, InfoDistributor.LAUNCHER_NAME)" in versions
+assert 'LEGACY_FOLDER = "TurtleLauncher"' in metadata and 'if (legacy.isDirectory) legacy else current' in metadata
+settings = (JAVA / "com/endiq/turtlelauncher/setting/AllSettings.kt").read_text()
+assert re.search(r'@JvmStatic val selectedLogo\s*= StringSettingUnit\("selected_logo", ""\)', settings)
+assert '0018-original-moonrise-stars.png' not in settings
+assert 'getSelectedLogo().getValue()' in main
+assert 'minSdk = 26' in (ROOT / 'TurtleLauncher/build.gradle.kts').read_text()
 
 workflow = (ROOT / ".github/workflows/build.yml").read_text()
 assert "WurstLauncher-release-apk" in workflow and "WurstLauncher-4.apk" in workflow

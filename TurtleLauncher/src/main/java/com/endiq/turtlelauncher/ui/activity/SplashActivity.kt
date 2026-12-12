@@ -43,7 +43,7 @@ class SplashActivity : BaseActivity() {
         binding.splashText.setText(R.string.splash_screen_desc)
         // A user-picked logo (LogoPickerFragment) is applied by LogoImageView/AnimatedLogo.bind
         // from the inflated layout, so it also survives the hover/press animation.
-        // Assemble the splash top-to-bottom: turtle logo, name, status text, button.
+        // Assemble the splash top-to-bottom: Wurst logo, name, status text, button.
         binding.root.post {
             TurtleTransitions.stagger(
                 listOf(binding.splashLogo, binding.titleText, binding.splashText, binding.startButton),

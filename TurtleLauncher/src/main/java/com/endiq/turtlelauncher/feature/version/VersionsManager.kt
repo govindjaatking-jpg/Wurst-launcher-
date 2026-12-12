@@ -179,19 +179,19 @@ object VersionsManager {
         versionName?.let { name -> versions.any { it.getVersionName() == name } } ?: false
 
     /**
-     * @return the Turtle launcher version marker folder
+     * @return the launcher version marker folder, retaining existing Turtle metadata
      */
-    fun getTurtleVersionPath(version: Version) = File(version.getVersionPath(), InfoDistributor.LAUNCHER_NAME)
+    fun getTurtleVersionPath(version: Version) = getTurtleVersionPath(version.getVersionPath())
 
     /**
-     * @return the Turtle launcher version marker folder for a directory
+     * @return the launcher version marker folder for a directory
      */
-    fun getTurtleVersionPath(folder: File) = File(folder, InfoDistributor.LAUNCHER_NAME)
+    fun getTurtleVersionPath(folder: File) = VersionMetadataPath.resolve(folder, InfoDistributor.LAUNCHER_NAME)
 
     /**
-     * @return the Turtle launcher version marker folder for a name
+     * @return the launcher version marker folder for a name
      */
-    fun getTurtleVersionPath(name: String) = File(getVersionPath(name), InfoDistributor.LAUNCHER_NAME)
+    fun getTurtleVersionPath(name: String) = getTurtleVersionPath(getVersionPath(name))
 
     /**
      * @return the icon configured for the current version
