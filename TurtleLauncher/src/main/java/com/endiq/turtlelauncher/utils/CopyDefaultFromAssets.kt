@@ -79,7 +79,7 @@ class CopyDefaultFromAssets {
                 // A layout that is not the stock v8 default must never be migrated.
                 if (info.get("author")?.takeUnless { it.isJsonNull }?.asString != "Turtle Officials" ||
                     info.get("name")?.takeUnless { it.isJsonNull }?.asString != "Default") return null
-                copy
+                return copy
             }
             val expected = normalized(reference) ?: return@runCatching false
             val actual = normalized(current) ?: return@runCatching false
