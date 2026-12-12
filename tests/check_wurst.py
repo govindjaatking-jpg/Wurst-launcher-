@@ -116,4 +116,10 @@ assert 'minSdk = 26' in (ROOT / 'TurtleLauncher/build.gradle.kts').read_text()
 workflow = (ROOT / ".github/workflows/build.yml").read_text()
 assert "WurstLauncher-release-apk" in workflow and "WurstLauncher-4.apk" in workflow
 assert "arena-apk-wurst" in workflow and "${{ github.sha }}" in workflow
+readme = (ROOT / "README.md").read_text()
+assert "WurstLauncher-4.apk" in readme and "arena-apk-wurst" in readme and "Starling" in readme
+assert "TurtleLauncher project" in readme and "1.jpg" not in readme
+for path in re.findall(r'(?:src|href)="([^"]+)"', readme):
+    if not path.startswith(("http", "#")):
+        assert (ROOT / path).exists(), path
 print(f"Wurst branding, {len(aliases)} launcher aliases, original artwork, localized UI, Mojo controls and safe migration passed")

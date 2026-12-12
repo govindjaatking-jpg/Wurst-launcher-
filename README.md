@@ -9,7 +9,7 @@
   <br />
   A modern, customizable Minecraft: Java Edition launcher for Android.
   <br />
-  <sub>🔥 Ember interface · 🎮 Mojo-style controls · 🔥 Customize everything</sub>
+  <sub>🔥 Ember interface · 🎮 Mojo-style controls · 🧩 Customize everything</sub>
 </p>
 
 <p align="center">
@@ -41,9 +41,7 @@
   </a>
 </p>
 
-<p align="center">
-  <hr width="70%" />
-</p>
+<hr width="70%" />
 
 <p align="center">
   <em>「 Every world has a story. Make yours extraordinary. 」</em>
@@ -111,6 +109,7 @@ From instance management and mod loaders to renderer options, Java runtimes, acc
 - Performance-focused launcher improvements.
 - JVM and RAM configuration.
 - Java runtime management.
+- Optional bundled Starling native Rust engine on supported arm64 devices.
 - Renderer selection and configuration.
 - MobileGlues renderer settings.
 - Mesa3D and LTW renderer integrations.
@@ -496,9 +495,7 @@ Wurst Launcher does not grant ownership of Minecraft. Users are responsible for 
   <a href="https://github.com/Endiq-jar">More projects by Endiq</a>
 </p>
 
-<p align="center">
-  <hr width="80%" />
-</p>
+<hr width="80%" />
 
 <h2 align="center">🔥 Thanks for visiting Wurst Launcher!</h2>
 
@@ -522,6 +519,4 @@ Wurst Launcher does not grant ownership of Minecraft. Users are responsible for 
   </a>
 </p>
 
-<p align="center">
-  <hr width="100%" />
-</p>
+<hr width="100%" />
