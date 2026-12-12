@@ -2,7 +2,7 @@ name: Build APK
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, arena/e7a8e4c2-wurst-launcher ]
   pull_request:
     branches: [ main ]
   workflow_dispatch:
@@ -198,3 +198,45 @@ jobs:
         with:
           name: TurtleLauncher-release-apk
           path: "**/build/outputs/apk/release/*.apk"
+
+  # Keep the APK itself (not the Actions ZIP wrapper) available as a direct download.
+  publish-apk:
+    if: github.ref == 'refs/heads/arena/e7a8e4c2-wurst-launcher'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Download verified APK artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: TurtleLauncher-release-apk
+          path: apk
+
+      - name: Publish standalone APK to GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: arena-apk-cfa3c45
+          SOURCE_SHA: cfa3c45cb1e0640ebc517fbe2e275ff067faa819
+        run: |
+          set -euo pipefail
+          mapfile -t apks < <(find apk -type f -name '*.apk')
+          if [ "${#apks[@]}" -ne 1 ]; then
+            echo "Expected exactly one universal APK, found ${#apks[@]}" >&2
+            exit 1
+          fi
+          mkdir -p release
+          cp "${apks[0]}" release/TurtleLauncher-4.apk
+          sha256=$(sha256sum release/TurtleLauncher-4.apk | cut -d ' ' -f 1)
+          notes=$(printf 'Standalone release APK for application source %s (Midnight Aurora / Starling changes).\n\nSHA-256: `%s`\n\nDownload TurtleLauncher-4.apk directly; no ZIP extraction is required.' "$SOURCE_SHA" "$sha256")
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" release/TurtleLauncher-4.apk --clobber
+            gh release edit "$RELEASE_TAG" --notes "$notes"
+          else
+            gh release create "$RELEASE_TAG" release/TurtleLauncher-4.apk \
+              --target "$SOURCE_SHA" --title 'TurtleLauncher 4 APK' \
+              --notes "$notes" --prerelease
+          fi
+          echo "Direct APK: https://github.com/${GITHUB_REPOSITORY}/releases/download/${RELEASE_TAG}/TurtleLauncher-4.apk" >> "$GITHUB_STEP_SUMMARY"
