@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original Wurst emblem for splash, home and the logo picker. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#171217" android:pathData="M 31 7 H 77 L 101 31 V 77 L 77 101 H 31 L 7 77 V 31 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#70372D" android:strokeWidth="2" android:pathData="M 31 7 H 77 L 101 31 V 77 L 77 101 H 31 L 7 77 V 31 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FF6B35" android:strokeWidth="2.5" android:pathData="M 12 40 V 31 L 31 12 H 40 M 68 96 H 77 L 96 77 V 68"/>
+    <path android:fillColor="#FF6B35" android:pathData="M 27 36 L 38 36 L 46 60 L 54 43 L 62 60 L 70 36 L 81 36 L 67 76 L 57 76 L 54 69 L 51 76 L 41 76 Z"/>
+    <path android:fillColor="#FFBF69" android:pathData="M 27 36 L 38 36 L 41 45 L 34 45 Z M 70 36 L 81 36 L 74 45 L 67 45 Z M 54 43 L 62 60 L 58 60 L 54 52 L 50 60 L 46 60 Z"/>
+    <path android:fillColor="#FFBF69" android:pathData="M 76 19 L 85 19 L 80 26 L 85 26 L 73 37 L 76 29 L 71 29 Z"/>
+    <path android:fillColor="#FFBF69" android:pathData="M 20 62 H 23 V 65 H 20 Z M 85 43 H 88 V 46 H 85 Z"/>
+</vector>

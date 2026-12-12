@@ -93,6 +93,7 @@ jobs:
           python3 tests/check_icons.py
           python3 tests/check_download_tabs.py
           python3 tests/check_translations.py
+          python3 tests/check_wurst.py
           python3 tests/check_glfw_overlay.py
           python3 tests/check_guest_bootstrap.py
           python3 tests/check_ui_lifecycle_guards.py
@@ -155,13 +156,25 @@ jobs:
 
       - name: Verify release APK packaging
         working-directory: ${{ steps.locate.outputs.dir }}
-        run: python3 tests/check_apk.py
+        run: |
+          python3 tests/check_apk.py
+          APK=$(find TurtleLauncher/build/outputs/apk/release -maxdepth 1 -name '*.apk' -print -quit)
+          SDK_BUILD_TOOLS="${ANDROID_HOME:-/usr/local/lib/android/sdk}/build-tools"
+          APKSIGNER=""
+          if [ -d "$SDK_BUILD_TOOLS" ]; then
+            APKSIGNER=$(find "$SDK_BUILD_TOOLS" -type f -name apksigner | sort -V | tail -1)
+          fi
+          if [ -n "$APKSIGNER" ]; then
+            "$APKSIGNER" verify --verbose "$APK"
+          else
+            echo '::warning::apksigner not found on runner; Python APK packaging verification still ran.'
+          fi
 
       - name: Upload unit test reports
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: TurtleLauncher-unit-test-reports
+          name: WurstLauncher-unit-test-reports
           path: "**/build/test-results/testDebugUnitTest/*.xml"
           if-no-files-found: warn
 
@@ -196,7 +209,7 @@ jobs:
       - name: Upload release APK
         uses: actions/upload-artifact@v6
         with:
-          name: TurtleLauncher-release-apk
+          name: WurstLauncher-release-apk
           path: "**/build/outputs/apk/release/*.apk"
 
   # Keep the APK itself (not the Actions ZIP wrapper) available as a direct download.
@@ -211,15 +224,15 @@ jobs:
       - name: Download verified APK artifact
         uses: actions/download-artifact@v8
         with:
-          name: TurtleLauncher-release-apk
+          name: WurstLauncher-release-apk
           path: apk
 
       - name: Publish standalone APK to GitHub Releases
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          RELEASE_TAG: arena-apk-cfa3c45
-          SOURCE_SHA: cfa3c45cb1e0640ebc517fbe2e275ff067faa819
+          RELEASE_TAG: arena-apk-wurst
+          SOURCE_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
           mapfile -t apks < <(find apk -type f -name '*.apk')
@@ -228,15 +241,15 @@ jobs:
             exit 1
           fi
           mkdir -p release
-          cp "${apks[0]}" release/TurtleLauncher-4.apk
-          sha256=$(sha256sum release/TurtleLauncher-4.apk | cut -d ' ' -f 1)
-          notes=$(printf 'Standalone release APK for application source %s (Midnight Aurora / Starling changes).\n\nSHA-256: `%s`\n\nDownload TurtleLauncher-4.apk directly; no ZIP extraction is required.' "$SOURCE_SHA" "$sha256")
+          cp "${apks[0]}" release/WurstLauncher-4.apk
+          sha256=$(sha256sum release/WurstLauncher-4.apk | cut -d ' ' -f 1)
+          notes=$(printf 'Standalone Wurst Launcher APK built from %s (Ember UI, Wurst logo, Mojo-style controls and Starling).\n\nSHA-256: `%s`\n\nDownload WurstLauncher-4.apk directly; no ZIP extraction is required.' "$SOURCE_SHA" "$sha256")
           if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release upload "$RELEASE_TAG" release/TurtleLauncher-4.apk --clobber
+            gh release upload "$RELEASE_TAG" release/WurstLauncher-4.apk --clobber
             gh release edit "$RELEASE_TAG" --notes "$notes"
           else
-            gh release create "$RELEASE_TAG" release/TurtleLauncher-4.apk \
-              --target "$SOURCE_SHA" --title 'TurtleLauncher 4 APK' \
+            gh release create "$RELEASE_TAG" release/WurstLauncher-4.apk \
+              --target "$SOURCE_SHA" --title 'Wurst Launcher 4 APK' \
               --notes "$notes" --prerelease
           fi
-          echo "Direct APK: https://github.com/${GITHUB_REPOSITORY}/releases/download/${RELEASE_TAG}/TurtleLauncher-4.apk" >> "$GITHUB_STEP_SUMMARY"
+          echo "Direct APK: https://github.com/${GITHUB_REPOSITORY}/releases/download/${RELEASE_TAG}/WurstLauncher-4.apk" >> "$GITHUB_STEP_SUMMARY"

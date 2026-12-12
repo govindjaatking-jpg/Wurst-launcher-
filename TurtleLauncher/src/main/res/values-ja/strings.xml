@@ -97,13 +97,13 @@
     <string name="main_share_logs">ログファイルを共有</string>
     <string name="main_stats_weekly_label">プレイ時間（過去 7 日間）</string>
     <string name="main_terracotta">フレンド / LAN プレイ</string>
-    <string name="main_top_bar_subtitle">スムーズ • 高速 • モダン</string>
+    <string name="main_top_bar_subtitle">MINECRAFT JAVA • あなたの世界。あなたのルール。</string>
     <string name="music_title">音楽</string>
     <string name="setting_launcher_language">言語</string>
     <string name="setting_launcher_language_summary">すぐに反映されます。未翻訳の画面は英語のまま表示されます。</string>
     <string name="settings_hub_search_hint">設定を検索</string>
-    <string name="settings_hub_subtitle">Turtle の見た目、動作、遊び方に関わるすべて</string>
-    <string name="settings_row_about_desc">TurtleLauncher のバージョンとクレジット</string>
+    <string name="settings_hub_subtitle">Wurst の見た目、動作、遊び方に関わるすべて</string>
+    <string name="settings_row_about_desc">Wurst Launcher のバージョンとクレジット</string>
     <string name="settings_row_about_title">このアプリについて</string>
     <string name="settings_row_accessibility_desc">文字サイズ、フォント、ハイコントラスト表示</string>
     <string name="settings_row_accessibility_title">アクセシビリティ</string>
@@ -140,4 +140,15 @@
     <string name="settings_section_performance">パフォーマンス</string>
     <string name="version_no_versions">インストール済みのバージョンはありません</string>
     <string name="version_select_hint">バージョンを選択（長押しでリセット）</string>
+    <string name="main_wurst_hero_title">いつでも準備完了。</string>
+    <string name="main_wurst_hero_subtitle">Wurst で起動、建築、冒険。</string>
+    <string name="main_wurst_console">WURST / 起動コンソール</string>
+    <string name="main_rail_about">このアプリについて</string>
+    <string name="main_rail_controls">操作</string>
+    <string name="main_rail_install">JAR を導入</string>
+    <string name="main_rail_logs">ログ</string>
+    <string name="main_rail_modpacks">Modpack</string>
+    <string name="artwork_ic_turtle_full">Wurst ロゴ</string>
+    <string name="custom_logo_default">Wurst（既定）</string>
+    <string name="main_top_bar_title">Wurst Launcher</string>
 </resources>

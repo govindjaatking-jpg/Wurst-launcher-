@@ -153,6 +153,7 @@ object AnimatedIcon {
     @JvmStatic
     fun logoStyleFor(resource: Int): Style = when (resource) {
         R.drawable.ic_turtle_full -> Style.LOGO_GLIDE
+        R.drawable.wurst_mark -> Style.LOGO_GLIDE
         R.drawable.ic_minecraft -> Style.LOGO_BOUNCE
         R.drawable.ic_command_block -> Style.LOGO_TWIST
         R.drawable.app_name_title -> Style.LOGO_SHIMMER
@@ -178,7 +179,7 @@ object AnimatedIcon {
     @JvmStatic
     fun bindAny(view: ImageView, resource: Int) {
         if (resource == 0) return
-        if (AnimatedLogo.isAnimatedLogo(resource)) {
+        if (resource == R.drawable.wurst_mark || AnimatedLogo.isAnimatedLogo(resource)) {
             clear(view)
             AnimatedLogo.bind(view, resource)
         } else {

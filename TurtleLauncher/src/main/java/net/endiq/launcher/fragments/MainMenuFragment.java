@@ -66,6 +66,7 @@ import java.io.File;
 public class MainMenuFragment extends FragmentWithAnim {
     public static final String TAG = "MainMenuFragment";
     private FragmentLauncherBinding binding;
+    private String logoSelection;
     private ActivityResultLauncher<Object> modpackImportLauncher;
     private final net.endiq.launcher.progresskeeper.TaskCountListener tasksBadgeListener = this::updateTasksBadge;
 
@@ -91,7 +92,8 @@ public class MainMenuFragment extends FragmentWithAnim {
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
-        binding.aboutText.setText(InfoCenter.replaceName(requireActivity(), R.string.about_tab));
+        logoSelection = com.endiq.turtlelauncher.setting.AllSettings.getSelectedLogo().getValue();
+        binding.aboutText.setText(R.string.main_rail_about);
         binding.aboutButton.setOnClickListener(v -> ZHTools.swapFragmentWithAnim(this, AboutFragment.class, AboutFragment.TAG, null));
         binding.customControlButton.setOnClickListener(v -> ZHTools.swapFragmentWithAnim(this, ControlButtonFragment.class, ControlButtonFragment.TAG, null));
         binding.installJarButton.setOnClickListener(v -> runInstallerWithConfirmation(false));
@@ -114,7 +116,7 @@ public class MainMenuFragment extends FragmentWithAnim {
             }
         });
         // Footer: launcher name, version string, and GitHub link
-        binding.footerAppName.setText(com.endiq.turtlelauncher.InfoDistributor.LAUNCHER_NAME);
+        binding.footerAppName.setText(com.endiq.turtlelauncher.InfoDistributor.APP_NAME);
         binding.footerVersionText.setText("v" + com.endiq.turtlelauncher.BuildConfig.VERSION_NAME);
         binding.footerGithubButton.setOnClickListener(v ->
             ZHTools.openLink(requireActivity(), com.endiq.turtlelauncher.utils.path.UrlManager.URL_HOME));
@@ -148,7 +150,7 @@ public class MainMenuFragment extends FragmentWithAnim {
         binding.versionInfo.setSelected(true);
 
         // Top app bar: title/subtitle + quick-action icon row
-        binding.homeTopBarTitle.setText(com.endiq.turtlelauncher.InfoDistributor.LAUNCHER_NAME);
+        binding.homeTopBarTitle.setText(com.endiq.turtlelauncher.InfoDistributor.APP_NAME);
         binding.topBarLogoButton.setOnClickListener(v -> ZHTools.swapFragmentWithAnim(this,
             com.endiq.turtlelauncher.ui.fragment.LogoPickerFragment.class,
             com.endiq.turtlelauncher.ui.fragment.LogoPickerFragment.TAG, null));
@@ -193,6 +195,13 @@ public class MainMenuFragment extends FragmentWithAnim {
     public void onResume() {
         super.onResume();
         if (binding == null) return;
+        String selectedLogo = com.endiq.turtlelauncher.setting.AllSettings.getSelectedLogo().getValue();
+        if (!selectedLogo.equals(logoSelection)) {
+            logoSelection = selectedLogo;
+            com.endiq.turtlelauncher.utils.anim.AnimatedLogo.bind(binding.wurstHeaderLogo, R.drawable.wurst_mark);
+            com.endiq.turtlelauncher.utils.anim.AnimatedLogo.bind(binding.wurstHeroLogo, R.drawable.wurst_mark);
+            com.endiq.turtlelauncher.utils.anim.AnimatedLogo.bind(binding.wurstConsoleArt, R.drawable.wurst_mark);
+        }
         refreshLastGameLog();
         populateFeaturePlugins();
     }

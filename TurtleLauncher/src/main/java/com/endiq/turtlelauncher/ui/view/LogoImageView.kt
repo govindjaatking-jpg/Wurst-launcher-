@@ -20,7 +20,7 @@ class LogoImageView @JvmOverloads constructor(
         val source = values.getResourceId(0, 0)
         values.recycle()
         if (source != 0) {
-            if (AnimatedLogo.isAnimatedLogo(source)) {
+            if (source == com.endiq.turtlelauncher.R.drawable.wurst_mark || AnimatedLogo.isAnimatedLogo(source)) {
                 isClickable = true
                 isFocusable = true
             }

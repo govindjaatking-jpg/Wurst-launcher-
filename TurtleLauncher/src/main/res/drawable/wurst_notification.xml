@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-color Wurst mark, also suitable for Android's status bar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M 3 6 H 6 L 8 13 L 12 8 L 16 13 L 18 6 H 21 L 16 19 H 13 L 12 16 L 11 19 H 8 Z"/>
+</vector>

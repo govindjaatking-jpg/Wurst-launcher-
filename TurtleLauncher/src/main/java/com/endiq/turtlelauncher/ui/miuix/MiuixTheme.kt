@@ -65,67 +65,63 @@ data class MiuixColorScheme(
 
 object MiuixTheme {
     /**
-     * Miuix `darkColorScheme()`, re-hued to the **Midnight Aurora** visual language:
-     * a deep midnight-blue canvas with luminous teal primary (`#00E5C4`) and violet
-     * secondary (`#8B7CF6`). These values mirror the `colors.xml` tokens so every
-     * Miuix-drawn component (AnimButton, Switch, Slider, etc.) renders in the same
-     * aurora palette as the XML layouts. `onPrimary` is dark ink on the teal primary
-     * for readable contrast.
+     * Wurst Ember: warm charcoal, vivid orange and amber. These roles match the
+     * Android resources so custom Miuix controls and XML layouts share one theme.
      */
     @JvmField
     val DarkColorScheme = MiuixColorScheme(
-        primary = 0xFF00E5C4.toInt(),
-        onPrimary = 0xFF06231E.toInt(),
-        primaryVariant = 0xFF00B89A.toInt(),
-        onPrimaryVariant = 0xFFB3F7EE.toInt(),
-        primaryContainer = 0xFF103A36.toInt(),
-        onPrimaryContainer = 0xFFB3F7EE.toInt(),
-        disabledPrimary = 0x6600E5C4.toInt(),
-        disabledOnPrimary = 0xFF4A566B.toInt(),
-        disabledPrimaryButton = 0x6600E5C4.toInt(),
-        disabledOnPrimaryButton = 0xFF4A566B.toInt(),
-        disabledPrimarySlider = 0x4D00E5C4.toInt(),
-        secondary = 0xFF8B7CF6.toInt(),
-        onSecondary = 0xFF1A1340.toInt(),
-        secondaryVariant = 0xFF162238.toInt(),
-        onSecondaryVariant = 0xFF7B8AA3.toInt(),
-        disabledSecondary = 0xFF162238.toInt(),
-        disabledOnSecondary = 0xFF4A566B.toInt(),
-        disabledSecondaryVariant = 0xFF162238.toInt(),
-        disabledOnSecondaryVariant = 0xFF4A566B.toInt(),
-        secondaryContainer = 0xFF241D4D.toInt(),
-        onSecondaryContainer = 0xFFC9C0F8.toInt(),
-        secondaryContainerVariant = 0xFF162238.toInt(),
-        onSecondaryContainerVariant = 0xFF7B8AA3.toInt(),
-        tertiaryContainer = 0xFF1C2A40.toInt(),
-        onTertiaryContainer = 0xFFC9C0F8.toInt(),
-        tertiaryContainerVariant = 0xFF162238.toInt(),
-        background = 0xFF0A0E1A.toInt(),
-        onBackground = 0xE6E8ECF4.toInt(),
-        onBackgroundVariant = 0xFF7B8AA3.toInt(),
-        surface = 0xFF101A2E.toInt(),
-        onSurface = 0xFFE8ECF4.toInt(),
-        surfaceVariant = 0xFF162238.toInt(),
-        onSurfaceSecondary = 0xCCE8ECF4.toInt(),
-        onSurfaceVariantSummary = 0x807B8AA3.toInt(),
-        onSurfaceVariantActions = 0x667B8AA3.toInt(),
-        disabledOnSurface = 0xFF4A566B.toInt(),
-        surfaceContainer = 0xFF101A2E.toInt(),
-        onSurfaceContainer = 0xE6E8ECF4.toInt(),
-        surfaceContainerHigh = 0xFF132035.toInt(),
-        onSurfaceContainerHigh = 0xFF4A566B.toInt(),
-        surfaceContainerHighest = 0xFF162238.toInt(),
-        onSurfaceContainerHighest = 0xFFE8ECF4.toInt(),
-        outline = 0xFF1E2D45.toInt(),
-        dividerLine = 0xFF1E2D45.toInt(),
+        primary = 0xFFFF6B35.toInt(),
+        onPrimary = 0xFF1A100D.toInt(),
+        primaryVariant = 0xFFD94822.toInt(),
+        onPrimaryVariant = 0xFFFFE0BA.toInt(),
+        primaryContainer = 0xFF48251D.toInt(),
+        onPrimaryContainer = 0xFFFFE0BA.toInt(),
+        disabledPrimary = 0x66FF6B35.toInt(),
+        disabledOnPrimary = 0xFF80696F.toInt(),
+        disabledPrimaryButton = 0x66FF6B35.toInt(),
+        disabledOnPrimaryButton = 0xFF80696F.toInt(),
+        disabledPrimarySlider = 0x4DFF6B35.toInt(),
+        secondary = 0xFFFFBF69.toInt(),
+        onSecondary = 0xFF2C180F.toInt(),
+        secondaryVariant = 0xFF2A2028.toInt(),
+        onSecondaryVariant = 0xFFC2A6A3.toInt(),
+        disabledSecondary = 0xFF2A2028.toInt(),
+        disabledOnSecondary = 0xFF80696F.toInt(),
+        disabledSecondaryVariant = 0xFF2A2028.toInt(),
+        disabledOnSecondaryVariant = 0xFF80696F.toInt(),
+        secondaryContainer = 0xFF48291F.toInt(),
+        onSecondaryContainer = 0xFFFFD99A.toInt(),
+        secondaryContainerVariant = 0xFF2A2028.toInt(),
+        onSecondaryContainerVariant = 0xFFC2A6A3.toInt(),
+        tertiaryContainer = 0xFF36232A.toInt(),
+        onTertiaryContainer = 0xFFFFD99A.toInt(),
+        tertiaryContainerVariant = 0xFF2A2028.toInt(),
+        background = 0xFF111014.toInt(),
+        onBackground = 0xE6FFF4E8.toInt(),
+        onBackgroundVariant = 0xFFC2A6A3.toInt(),
+        surface = 0xFF201820.toInt(),
+        onSurface = 0xFFFFF4E8.toInt(),
+        surfaceVariant = 0xFF2A2028.toInt(),
+        onSurfaceSecondary = 0xCCFFF4E8.toInt(),
+        onSurfaceVariantSummary = 0x80C2A6A3.toInt(),
+        onSurfaceVariantActions = 0x66C2A6A3.toInt(),
+        disabledOnSurface = 0xFF80696F.toInt(),
+        surfaceContainer = 0xFF201820.toInt(),
+        onSurfaceContainer = 0xE6FFF4E8.toInt(),
+        surfaceContainerHigh = 0xFF281E26.toInt(),
+        onSurfaceContainerHigh = 0xFF80696F.toInt(),
+        surfaceContainerHighest = 0xFF2A2028.toInt(),
+        onSurfaceContainerHighest = 0xFFFFF4E8.toInt(),
+        outline = 0xFF493039.toInt(),
+        dividerLine = 0xFF493039.toInt(),
         windowDimming = 0x99000000.toInt(),
-        error = 0xFFF87171.toInt(),
-        onError = 0xFF0A0E1A.toInt(),
+        error = 0xFFFF6B72.toInt(),
+        onError = 0xFF111014.toInt(),
         errorContainer = 0xFF3A1520.toInt(),
         onErrorContainer = 0xFFFFD5D9.toInt(),
-        sliderKeyPoint = 0x4D00E5C4,
+        sliderKeyPoint = 0x4DFF6B35,
         sliderKeyPointForeground = 0xFFFFFFFF.toInt(),
-        sliderBackground = 0x267B8AA3
+        sliderBackground = 0x26C2A6A3
     )
 
     /**
@@ -152,13 +148,13 @@ object MiuixTheme {
      * Standard Miuix component corner radii in dp.
      */
     object CornerRadiiDp {
-        const val CARD = 16f
-        const val BUTTON = 16f
-        const val TEXT_FIELD = 16f
-        const val TAB_ROW = 12f
-        const val TAB_INDICATOR = 8f
-        const val DIALOG = 32f
-        const val POPUP = 20f
+        const val CARD = 8f
+        const val BUTTON = 8f
+        const val TEXT_FIELD = 8f
+        const val TAB_ROW = 8f
+        const val TAB_INDICATOR = 6f
+        const val DIALOG = 14f
+        const val POPUP = 12f
     }
 
     /**

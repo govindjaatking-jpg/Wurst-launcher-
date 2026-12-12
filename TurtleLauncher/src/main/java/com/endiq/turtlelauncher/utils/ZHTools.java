@@ -106,16 +106,16 @@ public final class ZHTools {
     }
 
     /**
-     * The logo to show everywhere the launcher's turtle logo appears: the user's picked logo,
-     * or the built-in turtle when nothing is picked (or the picked file can't be decoded).
+     * The logo to show everywhere the launcher logo appears: the user's picked logo,
+     * or the built-in Wurst mark when nothing is picked (or the picked file can't be decoded).
      */
     public synchronized static Drawable customLogo(Context context) {
         Drawable custom = customLogoOrNull();
         if (custom != null) return custom;
-        return ResourcesCompat.getDrawable(context.getResources(), R.drawable.ic_turtle_full, context.getTheme());
+        return ResourcesCompat.getDrawable(context.getResources(), R.drawable.wurst_mark, context.getTheme());
     }
 
-    /** The user's picked logo as a drawable, or null when the built-in turtle should be used. */
+    /** The user's picked logo as a drawable, or null when the built-in Wurst mark should be used. */
     public static Drawable customLogoOrNull() {
         File logoFile = getCustomLogo();
         if (logoFile == null) return null;

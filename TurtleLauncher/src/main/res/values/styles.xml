@@ -33,7 +33,7 @@
              The accessibility font-family setting can still override with a system font. -->
         <item name="android:colorBackgroundCacheHint">@null</item>
 
-        <!-- Accent & Control Tokens — new coral/teal palette -->
+        <!-- Accent & Control Tokens — Wurst ember orange / amber -->
         <item name="colorAccent">@color/miuix_primary</item>
         <item name="colorPrimary">@color/miuix_primary</item>
         <item name="colorPrimaryDark">@color/miuix_surface</item>
@@ -62,7 +62,7 @@
              full-screen dialog surface all animate instead of hard-cutting). -->
         <item name="android:windowAnimationStyle">@style/TurtleActivityAnimation</item>
 
-        <!-- Dark window chrome — midnight aurora -->
+        <!-- Dark window chrome — Wurst ember -->
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowLightNavigationBar">false</item>
         <item name="android:colorBackgroundFloating">@color/miuix_surface_container_highest</item>
@@ -114,7 +114,7 @@
         <item name="android:letterSpacing">0.01</item>
     </style>
 
-    <!-- Primary Button — flat coral -->
+    <!-- Primary Button — Wurst ember -->
     <style name="TurtleButton" parent="Widget.AppCompat.Button">
         <item name="android:background">@drawable/bg_launch_button</item>
         <item name="android:textColor">@color/miuix_on_primary</item>

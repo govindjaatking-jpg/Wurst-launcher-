@@ -4,7 +4,7 @@ import java.io.File
 
 /**
  * One row in the logo picker. [file] is null for the built-in default logo
- * (rendered from R.drawable.ic_turtle_full); otherwise it's a file under
+ * (rendered from R.drawable.wurst_mark); otherwise it's a file under
  * PathManager.DIR_CUSTOM_LOGO (bundled-pack or user-imported).
  */
 data class LogoEntry(

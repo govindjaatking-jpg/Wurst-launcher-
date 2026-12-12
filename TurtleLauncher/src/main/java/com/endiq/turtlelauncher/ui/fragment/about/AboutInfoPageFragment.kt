@@ -93,7 +93,7 @@ class AboutInfoPageFragment() : Fragment(R.layout.fragment_about_info_page) {
         mAboutData.add(
             AboutItemBean(
                 com.endiq.turtlelauncher.utils.ZHTools.customLogo(requireContext()),
-                "Turtle Launcher",
+                InfoDistributor.APP_NAME,
                 getString(R.string.about_TurtleLauncher_desc),
                 AboutItemButtonBean(requireActivity(), "Github", UrlManager.URL_HOME)
             )

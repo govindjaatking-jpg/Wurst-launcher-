@@ -54,10 +54,10 @@ object AnimatedLogo {
     fun bind(view: ImageView, resource: Int) {
         AnimatedIcon.clear(view) // a view is either a WebP logo or a vector icon
         clear(view)
-        // The turtle is the launcher's replaceable logo: when the user picked another one
+        // The Wurst mark is the launcher's replaceable logo: when the user picked another one
         // (LogoPickerFragment) it replaces the artwork, and its animated WebP is skipped,
-        // since that frame set belongs to the built-in turtle and would bring it back.
-        val picked = if (resource == R.drawable.ic_turtle_full) ZHTools.customLogoOrNull() else null
+        // since the legacy frame set belongs to the old artwork and would bring it back.
+        val picked = if (resource == R.drawable.wurst_mark || resource == R.drawable.ic_turtle_full) ZHTools.customLogoOrNull() else null
         val static = picked ?: ContextCompat.getDrawable(view.context, resource)
         view.setImageDrawable(static)
         // Kinetic layer: every logo has its own slow transform style (glide, bounce,

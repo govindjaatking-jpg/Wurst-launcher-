@@ -69,7 +69,7 @@ public class ScreenRecorderAudioService extends Service {
         try {
             Notification notification = new NotificationCompat.Builder(this, Tools.NOTIFICATION_CHANNEL_DEFAULT)
                     .setContentTitle("Recording game audio")
-                    .setSmallIcon(R.mipmap.ic_launcher)
+                    .setSmallIcon(R.drawable.wurst_notification)
                     .setSilent(true)
                     .setOngoing(true)
                     .build();

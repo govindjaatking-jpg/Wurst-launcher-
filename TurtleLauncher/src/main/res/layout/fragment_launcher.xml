@@ -9,20 +9,21 @@
     android:background="@color/background_app"
     tools:ignore="ContentDescription">
 
-    <!-- ── TOP APP BAR: aurora-tinted glass bar spanning full width ── -->
+    <!-- ── TOP APP BAR: Wurst header spanning full width ── -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/home_top_bar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:background="@drawable/bg_topbar_aurora"
+        android:background="@drawable/wurst_home_header"
         android:paddingHorizontal="@dimen/space_l"
         android:paddingTop="@dimen/space_m"
-        android:paddingBottom="@dimen/space_s"
+        android:paddingBottom="@dimen/space_m"
+        android:minHeight="72dp"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        <!-- Brand mark: glowing turtle icon + app title -->
+        <!-- Brand mark: Wurst emblem and app title -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -40,10 +41,10 @@
                 android:gravity="center_vertical">
 
                 <com.endiq.turtlelauncher.ui.view.AnimatedIconView
-                    android:layout_width="28dp"
-                    android:layout_height="28dp"
-                    android:src="@drawable/ic_turtle_logo"
-                    android:tint="@color/accent_primary"
+                    android:id="@+id/wurst_header_logo"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:src="@drawable/wurst_mark"
                     android:contentDescription="@string/main_nav_logo"/>
 
                 <TextView
@@ -52,7 +53,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:text="@string/main_top_bar_title"
-                    android:textSize="20sp"
+                    android:textSize="24sp"
                     android:textStyle="bold"
                     android:textColor="@color/turtle_primary_text"
                     android:letterSpacing="0.02"/>
@@ -64,9 +65,9 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
                 android:text="@string/main_top_bar_subtitle"
-                android:textSize="11sp"
-                android:textColor="@color/turtle_text_secondary"
-                android:letterSpacing="0.05"/>
+                android:textSize="10sp"
+                android:textColor="@color/accent_primary"
+                android:letterSpacing="0.08"/>
         </LinearLayout>
 
         <!-- Quick-action icon cluster, right-aligned -->
@@ -207,7 +208,7 @@
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
-    <!-- ── LEFT PANEL: content area with aurora-tinted glass cards ── -->
+    <!-- ── LEFT PANEL: Wurst dashboard and quick actions ── -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="0dp"
         android:layout_height="0dp"
@@ -226,11 +227,12 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent">
 
-            <!-- Quick actions rail: floating glass squares -->
+            <!-- Quick actions rail: labeled Wurst shortcuts -->
             <androidx.core.widget.NestedScrollView
                 android:id="@+id/quick_actions_rail"
-                android:layout_width="56dp"
+                android:layout_width="84dp"
                 android:layout_height="0dp"
+                android:background="@drawable/wurst_home_rail"
                 android:scrollbars="none"
                 android:paddingTop="@dimen/space_m"
                 app:layout_constraintTop_toTopOf="parent"
@@ -241,157 +243,200 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical"
-                    android:paddingHorizontal="@dimen/space_s">
+                    android:paddingHorizontal="6dp">
 
                     <!-- Browse Mods -->
                     <com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout
                         android:id="@+id/about_button"
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:layout_marginBottom="@dimen/space_s"
+                        android:layout_width="match_parent"
+                        android:layout_height="62dp"
+                        android:layout_marginBottom="6dp"
                         android:background="@drawable/background_grid_card"
                         app:ripple_for_relative="true">
                         <com.endiq.turtlelauncher.ui.view.AnimatedIconView
                             android:id="@+id/about_icon"
                             android:layout_width="24dp"
                             android:layout_height="24dp"
-                            android:layout_centerInParent="true"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
                             android:src="@drawable/ic_puzzle_piece"
                             android:tint="@color/accent_primary"/>
                         <TextView
                             android:id="@+id/about_text"
-                            android:layout_width="wrap_content"
+                            android:text="@string/main_rail_about"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:visibility="gone"
-                            android:textSize="13sp"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="6dp"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingHorizontal="2dp"
+                            android:visibility="visible"
+                            android:textSize="10sp"
                             android:textStyle="bold"
-                            android:textColor="@color/turtle_primary_text"/>
+                            android:textColor="@color/turtle_text_secondary"/>
                     </com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout>
 
                     <!-- Custom Controls -->
                     <com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout
                         android:id="@+id/custom_control_button"
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:layout_marginBottom="@dimen/space_s"
+                        android:layout_width="match_parent"
+                        android:layout_height="62dp"
+                        android:layout_marginBottom="6dp"
                         android:background="@drawable/background_grid_card"
                         app:ripple_for_relative="true">
                         <com.endiq.turtlelauncher.ui.view.AnimatedIconView
                             android:id="@+id/custom_control_icon"
                             android:layout_width="24dp"
                             android:layout_height="24dp"
-                            android:layout_centerInParent="true"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
                             android:src="@drawable/ic_gamepad"
                             android:tint="@color/accent_primary"/>
                         <TextView
-                            android:layout_width="wrap_content"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:visibility="gone"
-                            android:text="@string/custom_control_title"
-                            android:textSize="13sp"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="6dp"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingHorizontal="2dp"
+                            android:visibility="visible"
+                            android:text="@string/main_rail_controls"
+                            android:textSize="10sp"
                             android:textStyle="bold"
-                            android:textColor="@color/turtle_primary_text"/>
+                            android:textColor="@color/turtle_text_secondary"/>
                     </com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout>
 
                     <!-- Install JAR -->
                     <com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout
                         android:id="@+id/install_jar_button"
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:layout_marginBottom="@dimen/space_s"
+                        android:layout_width="match_parent"
+                        android:layout_height="62dp"
+                        android:layout_marginBottom="6dp"
                         android:background="@drawable/background_grid_card"
                         app:ripple_for_relative="true">
                         <com.endiq.turtlelauncher.ui.view.AnimatedIconView
                             android:id="@+id/install_jar_icon"
                             android:layout_width="24dp"
                             android:layout_height="24dp"
-                            android:layout_centerInParent="true"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
                             android:src="@drawable/ic_java"
                             android:tint="@color/accent_primary"/>
                         <TextView
-                            android:layout_width="wrap_content"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:visibility="gone"
-                            android:text="@string/main_install_jar_file"
-                            android:textSize="13sp"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="6dp"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingHorizontal="2dp"
+                            android:visibility="visible"
+                            android:text="@string/main_rail_install"
+                            android:textSize="10sp"
                             android:textStyle="bold"
-                            android:textColor="@color/turtle_primary_text"/>
+                            android:textColor="@color/turtle_text_secondary"/>
                     </com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout>
 
                     <!-- Friends -->
                     <com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout
                         android:id="@+id/friends_button"
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:layout_marginBottom="@dimen/space_s"
+                        android:layout_width="match_parent"
+                        android:layout_height="62dp"
+                        android:layout_marginBottom="6dp"
                         android:background="@drawable/background_grid_card"
                         app:ripple_for_relative="true">
                         <com.endiq.turtlelauncher.ui.view.AnimatedIconView
                             android:id="@+id/friends_icon"
                             android:layout_width="24dp"
                             android:layout_height="24dp"
-                            android:layout_centerInParent="true"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
                             android:src="@drawable/ic_friends_network"
                             android:tint="@color/accent_primary"
                             android:contentDescription="@string/social_title"/>
                         <TextView
-                            android:layout_width="wrap_content"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:visibility="gone"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="6dp"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingHorizontal="2dp"
+                            android:visibility="visible"
                             android:text="@string/social_title"
-                            android:textSize="13sp"
+                            android:textSize="10sp"
                             android:textStyle="bold"
-                            android:textColor="@color/turtle_primary_text"/>
+                            android:textColor="@color/turtle_text_secondary"/>
                     </com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout>
 
                     <!-- Share Logs -->
                     <com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout
                         android:id="@+id/share_logs_button"
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:layout_marginBottom="@dimen/space_s"
+                        android:layout_width="match_parent"
+                        android:layout_height="62dp"
+                        android:layout_marginBottom="6dp"
                         android:background="@drawable/background_grid_card"
                         app:ripple_for_relative="true">
                         <com.endiq.turtlelauncher.ui.view.AnimatedIconView
                             android:id="@+id/share_logs_icon"
                             android:layout_width="24dp"
                             android:layout_height="24dp"
-                            android:layout_centerInParent="true"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
                             android:src="@drawable/ic_share"
                             android:tint="@color/accent_primary"/>
                         <TextView
-                            android:layout_width="wrap_content"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:visibility="gone"
-                            android:text="@string/main_share_logs"
-                            android:textSize="13sp"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="6dp"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingHorizontal="2dp"
+                            android:visibility="visible"
+                            android:text="@string/main_rail_logs"
+                            android:textSize="10sp"
                             android:textStyle="bold"
-                            android:textColor="@color/turtle_primary_text"/>
+                            android:textColor="@color/turtle_text_secondary"/>
                     </com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout>
 
                     <!-- Modpack Importer -->
                     <com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout
                         android:id="@+id/modpack_import_button"
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:layout_marginBottom="@dimen/space_s"
+                        android:layout_width="match_parent"
+                        android:layout_height="62dp"
+                        android:layout_marginBottom="6dp"
                         android:background="@drawable/background_grid_card"
                         app:ripple_for_relative="true">
                         <com.endiq.turtlelauncher.ui.view.AnimatedIconView
                             android:id="@+id/modpack_import_icon"
                             android:layout_width="24dp"
                             android:layout_height="24dp"
-                            android:layout_centerInParent="true"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="8dp"
                             android:src="@drawable/ic_zip"
                             android:tint="@color/accent_primary"/>
                         <TextView
-                            android:layout_width="wrap_content"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:visibility="gone"
-                            android:text="@string/main_modpack_import"
-                            android:textSize="13sp"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="6dp"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:ellipsize="end"
+                            android:paddingHorizontal="2dp"
+                            android:visibility="visible"
+                            android:text="@string/main_rail_modpacks"
+                            android:textSize="10sp"
                             android:textStyle="bold"
-                            android:textColor="@color/turtle_primary_text"/>
+                            android:textColor="@color/turtle_text_secondary"/>
                     </com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout>
 
                 </LinearLayout>
@@ -417,11 +462,49 @@
                     android:paddingTop="@dimen/space_m"
                     android:paddingBottom="@dimen/space_l">
 
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:padding="14dp"
+                        android:layout_marginBottom="@dimen/space_m"
+                        android:background="@drawable/wurst_hero">
+                        <com.endiq.turtlelauncher.ui.view.AnimatedIconView
+                            android:id="@+id/wurst_hero_logo"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:src="@drawable/wurst_mark"
+                            android:contentDescription="@string/artwork_ic_turtle_full"/>
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="12dp"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/main_wurst_hero_title"
+                                android:textStyle="bold"
+                                android:textSize="19sp"
+                                android:textColor="@color/turtle_primary_text"/>
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:text="@string/main_wurst_hero_subtitle"
+                                android:textSize="10sp"
+                                android:textColor="@color/palette_secondary"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
                     <!-- ── STATISTICS header ── -->
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="@string/main_section_statistics"
+                        android:textAllCaps="true"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="@color/accent_primary"
@@ -436,7 +519,7 @@
                         android:orientation="horizontal"
                         android:layout_marginBottom="@dimen/space_s">
 
-                        <!-- Play Time card: glassy elevated -->
+                        <!-- Play Time card: Wurst activity -->
                         <LinearLayout
                             android:id="@+id/stats_card"
                             android:layout_width="0dp"
@@ -445,7 +528,7 @@
                             android:layout_marginEnd="@dimen/space_s"
                             android:orientation="vertical"
                             android:padding="@dimen/space_m"
-                            android:background="@drawable/bg_glow_card">
+                            android:background="@drawable/wurst_dashboard_card">
 
                             <com.endiq.turtlelauncher.feature.turtle.WeeklyPlaytimeChartView
                                 android:id="@+id/stats_chart"
@@ -471,7 +554,7 @@
                             android:orientation="vertical"
                             android:gravity="center_horizontal"
                             android:padding="@dimen/space_m"
-                            android:background="@drawable/bg_glow_card"
+                            android:background="@drawable/wurst_dashboard_card"
                             android:foreground="?attr/selectableItemBackground"
                             android:clickable="true"
                             android:focusable="true">
@@ -504,7 +587,7 @@
                             android:layout_weight="1"
                             android:orientation="vertical"
                             android:padding="@dimen/space_m"
-                            android:background="@drawable/bg_glow_card">
+                            android:background="@drawable/wurst_dashboard_card">
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -573,7 +656,7 @@
                             android:layout_weight="1"
                             android:orientation="vertical"
                             android:padding="@dimen/space_m"
-                            android:background="@drawable/bg_glow_card">
+                            android:background="@drawable/wurst_dashboard_card">
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -609,7 +692,7 @@
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 
-        <!-- ── Footer: glassy bar with brand + github ── -->
+        <!-- ── Footer: Wurst brand and GitHub ── -->
         <LinearLayout
             android:id="@+id/launcher_footer"
             android:layout_width="match_parent"
@@ -618,7 +701,7 @@
             android:gravity="center_vertical"
             android:paddingHorizontal="@dimen/space_l"
             android:paddingVertical="@dimen/space_s"
-            android:background="@drawable/bg_topbar_aurora"
+            android:background="@drawable/wurst_home_footer"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent">
@@ -630,7 +713,7 @@
                 android:textStyle="bold"
                 android:textSize="14sp"
                 android:textColor="@color/turtle_text_primary"
-                tools:text="TurtleLauncher"/>
+                tools:text="Wurst Launcher"/>
 
             <TextView
                 android:id="@+id/footer_version_text"
@@ -655,18 +738,42 @@
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
-    <!-- ── RIGHT PANEL: play console with aurora gradient accent ── -->
+    <!-- ── RIGHT PANEL: Wurst play console ── -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/play_layout"
-        android:layout_width="220dp"
+        android:layout_width="240dp"
         android:layout_height="0dp"
-        android:background="@drawable/bg_right_panel"
+        android:background="@drawable/wurst_console_panel"
         android:paddingHorizontal="@dimen/space_m"
         android:paddingTop="@dimen/space_l"
         android:paddingBottom="@dimen/space_l"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@id/home_top_bar">
+
+        <TextView
+            android:id="@+id/wurst_console_kicker"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/main_wurst_console"
+            android:textColor="@color/palette_secondary"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.13"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <com.endiq.turtlelauncher.ui.view.AnimatedIconView
+            android:id="@+id/wurst_console_art"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/wurst_mark"
+            android:contentDescription="@string/artwork_ic_turtle_full"
+            app:layout_constraintTop_toBottomOf="@id/wurst_console_kicker"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/play_buttons_layout"
@@ -692,7 +799,7 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent"/>
 
-            <!-- Version selector: glassy rounded card -->
+            <!-- Version selector: Wurst profile card -->
             <com.endiq.turtlelauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/version"
                 android:layout_width="0dp"
@@ -756,10 +863,10 @@
 
             <com.endiq.turtlelauncher.ui.view.AnimatedIconButton
                 android:id="@+id/manager_profile_button"
-                android:layout_width="64dp"
+                android:layout_width="48dp"
                 android:layout_height="64dp"
                 android:layout_marginStart="6dp"
-                android:layout_marginBottom="@dimen/space_l"
+                android:layout_marginBottom="@dimen/space_s"
                 android:background="@drawable/background_grid_card"
                 android:padding="14dp"
                 android:src="@drawable/ic_setting"
@@ -768,11 +875,11 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="@id/version"/>
 
-            <!-- PLAY button: aurora gradient -->
+            <!-- PLAY button: ember gradient -->
             <com.endiq.turtlelauncher.ui.view.AnimButton
                 android:id="@+id/play_button"
                 android:layout_width="match_parent"
-                android:layout_height="54dp"
+                android:layout_height="58dp"
                 android:background="@drawable/bg_launch_button"
                 android:text="@string/main_launch"
                 android:textAllCaps="true"

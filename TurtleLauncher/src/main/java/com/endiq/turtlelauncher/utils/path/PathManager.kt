@@ -3,18 +3,21 @@ package com.endiq.turtlelauncher.utils.path
 import android.content.Context
 import android.os.Build.VERSION
 import android.os.Environment
-import com.endiq.turtlelauncher.InfoDistributor
 import org.apache.commons.io.FileUtils
 import java.io.File
 
 class PathManager {
     companion object {
+        // The displayed brand changed; keep the existing external/fallback game folder so
+        // Android 8/9 and devices without external storage retain worlds and control layouts.
+        private const val LEGACY_GAME_FOLDER = "TurtleLauncher"
+
         lateinit var DIR_NATIVE_LIB: String
         lateinit var DIR_FILE: File
         lateinit var DIR_DATA: String //Initialized later to get context
         lateinit var DIR_CACHE: File
         lateinit var DIR_MULTIRT_HOME: String
-        @JvmField var DIR_GAME_HOME: String = Environment.getExternalStorageDirectory().absolutePath + "/games/${InfoDistributor.LAUNCHER_NAME}"
+        @JvmField var DIR_GAME_HOME: String = Environment.getExternalStorageDirectory().absolutePath + "/games/$LEGACY_GAME_FOLDER"
         lateinit var DIR_LAUNCHER_LOG: String
         lateinit var DIR_CTRLMAP_PATH: String
         lateinit var DIR_ACCOUNT_NEW: String
@@ -81,10 +84,10 @@ class PathManager {
                 // getExternalFilesDir() returns null when external storage is missing
                 // or unmounted - fall back to an internal games dir instead of NPEing.
                 ctx.getExternalFilesDir(null)
-                    ?: File(ctx.filesDir, "games/${InfoDistributor.LAUNCHER_NAME}")
+                    ?: File(ctx.filesDir, "games/$LEGACY_GAME_FOLDER")
                         .also { runCatching { it.mkdirs() } }
             } else {
-                File(Environment.getExternalStorageDirectory(), "games/${InfoDistributor.LAUNCHER_NAME}")
+                File(Environment.getExternalStorageDirectory(), "games/$LEGACY_GAME_FOLDER")
             }
         }
     }

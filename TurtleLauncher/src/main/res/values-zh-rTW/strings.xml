@@ -97,13 +97,13 @@
     <string name="main_share_logs">分享日誌檔案</string>
     <string name="main_stats_weekly_label">遊玩時間（最近 7 天）</string>
     <string name="main_terracotta">好友 / 區域網路連線</string>
-    <string name="main_top_bar_subtitle">流暢 • 快速 • 現代</string>
+    <string name="main_top_bar_subtitle">MINECRAFT JAVA • 你的世界。你的規則。</string>
     <string name="music_title">音樂</string>
     <string name="setting_launcher_language">語言</string>
     <string name="setting_launcher_language_summary">立即生效。尚未翻譯的畫面仍會顯示英文。</string>
     <string name="settings_hub_search_hint">搜尋設定</string>
-    <string name="settings_hub_subtitle">決定 Turtle 外觀、運作方式與遊戲體驗的一切</string>
-    <string name="settings_row_about_desc">TurtleLauncher 版本與致謝</string>
+    <string name="settings_hub_subtitle">決定 Wurst 外觀、運作方式與遊戲體驗的一切</string>
+    <string name="settings_row_about_desc">Wurst Launcher 版本與致謝</string>
     <string name="settings_row_about_title">關於</string>
     <string name="settings_row_accessibility_desc">文字大小、字型與高對比顯示</string>
     <string name="settings_row_accessibility_title">無障礙</string>
@@ -140,4 +140,15 @@
     <string name="settings_section_performance">效能</string>
     <string name="version_no_versions">尚未安裝任何版本</string>
     <string name="version_select_hint">選擇版本（長按可重設）</string>
+    <string name="main_wurst_hero_title">隨時準備就緒。</string>
+    <string name="main_wurst_hero_subtitle">使用 Wurst 啟動、建造與探索。</string>
+    <string name="main_wurst_console">WURST / 啟動主控台</string>
+    <string name="main_rail_about">關於</string>
+    <string name="main_rail_controls">控制</string>
+    <string name="main_rail_install">安裝 JAR</string>
+    <string name="main_rail_logs">日誌</string>
+    <string name="main_rail_modpacks">模組包</string>
+    <string name="artwork_ic_turtle_full">Wurst 標誌</string>
+    <string name="custom_logo_default">Wurst（預設）</string>
+    <string name="main_top_bar_title">Wurst Launcher</string>
 </resources>

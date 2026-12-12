@@ -70,7 +70,7 @@ class LogoEntryAdapter(
             if (entry.file != null) {
                 glide.load(entry.file).transform(RoundedCorners(thumbnailCornerRadiusPx)).into(thumb)
             } else {
-                glide.load(R.drawable.ic_turtle_full).transform(RoundedCorners(thumbnailCornerRadiusPx)).into(thumb)
+                glide.load(R.drawable.wurst_mark).transform(RoundedCorners(thumbnailCornerRadiusPx)).into(thumb)
             }
 
             itemView.setOnClickListener {

@@ -97,13 +97,13 @@
     <string name="main_share_logs">Поделиться логами</string>
     <string name="main_stats_weekly_label">Время в игре (7 дней)</string>
     <string name="main_terracotta">Друзья / игра по локальной сети</string>
-    <string name="main_top_bar_subtitle">Плавно • Быстро • Современно</string>
+    <string name="main_top_bar_subtitle">MINECRAFT JAVA • ТВОЙ МИР. ТВОИ ПРАВИЛА.</string>
     <string name="music_title">Музыка</string>
     <string name="setting_launcher_language">Язык</string>
     <string name="setting_launcher_language_summary">Применяется сразу. Непереведённые экраны остаются на английском.</string>
     <string name="settings_hub_search_hint">Поиск настроек</string>
-    <string name="settings_hub_subtitle">Всё, что определяет вид, работу и игру в Turtle</string>
-    <string name="settings_row_about_desc">Версия TurtleLauncher и благодарности</string>
+    <string name="settings_hub_subtitle">Всё, что определяет вид, работу и игру в Wurst</string>
+    <string name="settings_row_about_desc">Версия Wurst Launcher и благодарности</string>
     <string name="settings_row_about_title">О приложении</string>
     <string name="settings_row_accessibility_desc">Размер текста, шрифт и высокий контраст</string>
     <string name="settings_row_accessibility_title">Специальные возможности</string>
@@ -140,4 +140,15 @@
     <string name="settings_section_performance">ПРОИЗВОДИТЕЛЬНОСТЬ</string>
     <string name="version_no_versions">Версии не установлены</string>
     <string name="version_select_hint">Выберите версию (долгое нажатие — сброс)</string>
+    <string name="main_wurst_hero_title">ГОТОВО, КОГДА ТЫ ГОТОВ.</string>
+    <string name="main_wurst_hero_subtitle">Запускай, строй и исследуй с Wurst.</string>
+    <string name="main_wurst_console">WURST / КОНСОЛЬ ЗАПУСКА</string>
+    <string name="main_rail_about">О приложении</string>
+    <string name="main_rail_controls">Управление</string>
+    <string name="main_rail_install">Установить JAR</string>
+    <string name="main_rail_logs">Логи</string>
+    <string name="main_rail_modpacks">Модпаки</string>
+    <string name="artwork_ic_turtle_full">Логотип Wurst</string>
+    <string name="custom_logo_default">Wurst (по умолчанию)</string>
+    <string name="main_top_bar_title">Wurst Launcher</string>
 </resources>

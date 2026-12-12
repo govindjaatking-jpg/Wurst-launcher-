@@ -3,19 +3,21 @@
     <item android:state_pressed="true">
         <shape android:shape="rectangle">
             <gradient
-                android:angle="135"
+                android:angle="0"
                 android:startColor="@color/launch_button_pressed"
                 android:endColor="@color/new_cyan_accent_pressed" />
             <corners android:radius="@dimen/radius_button" />
+            <stroke android:width="1dp" android:color="@color/palette_secondary" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <gradient
-                android:angle="135"
+                android:angle="0"
                 android:startColor="@color/launch_button_color"
                 android:endColor="@color/palette_secondary" />
             <corners android:radius="@dimen/radius_button" />
+            <stroke android:width="1dp" android:color="@color/palette_secondary" />
         </shape>
     </item>
 </selector>

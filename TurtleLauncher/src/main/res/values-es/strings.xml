@@ -97,13 +97,13 @@
     <string name="main_share_logs">Compartir registros</string>
     <string name="main_stats_weekly_label">Tiempo jugado (últimos 7 días)</string>
     <string name="main_terracotta">Amigos / juego en LAN</string>
-    <string name="main_top_bar_subtitle">Fluido • Rápido • Moderno</string>
+    <string name="main_top_bar_subtitle">MINECRAFT JAVA • TU MUNDO. TUS REGLAS.</string>
     <string name="music_title">Música</string>
     <string name="setting_launcher_language">Idioma</string>
     <string name="setting_launcher_language_summary">Se aplica al instante. Las pantallas sin traducir siguen en inglés.</string>
     <string name="settings_hub_search_hint">Buscar ajustes</string>
-    <string name="settings_hub_subtitle">Todo lo que define cómo se ve, funciona y juega Turtle</string>
-    <string name="settings_row_about_desc">Versión y créditos de TurtleLauncher</string>
+    <string name="settings_hub_subtitle">Todo lo que define cómo se ve, funciona y juega Wurst</string>
+    <string name="settings_row_about_desc">Versión y créditos de Wurst Launcher</string>
     <string name="settings_row_about_title">Acerca de</string>
     <string name="settings_row_accessibility_desc">Tamaño del texto, fuente y alto contraste</string>
     <string name="settings_row_accessibility_title">Accesibilidad</string>
@@ -140,4 +140,15 @@
     <string name="settings_section_performance">RENDIMIENTO</string>
     <string name="version_no_versions">No hay versiones instaladas</string>
     <string name="version_select_hint">Selecciona versión (mantén pulsado para restablecer)</string>
+    <string name="main_wurst_hero_title">LISTO CUANDO TÚ LO ESTÉS.</string>
+    <string name="main_wurst_hero_subtitle">Inicia, construye y explora con Wurst.</string>
+    <string name="main_wurst_console">WURST / CONSOLA DE INICIO</string>
+    <string name="main_rail_about">Acerca de</string>
+    <string name="main_rail_controls">Controles</string>
+    <string name="main_rail_install">Instalar JAR</string>
+    <string name="main_rail_logs">Registros</string>
+    <string name="main_rail_modpacks">Modpacks</string>
+    <string name="artwork_ic_turtle_full">Logo de Wurst</string>
+    <string name="custom_logo_default">Wurst (predeterminado)</string>
+    <string name="main_top_bar_title">Wurst Launcher</string>
 </resources>

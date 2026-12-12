@@ -3,7 +3,8 @@
 
 Android can only change the launcher icon by enabling one of several pre-declared
 `activity-alias` entries, and each needs its own icon resource. This script builds both
-from assets/logo_pack.zip so every logo in the picker can become the home-screen icon:
+from assets/logo_pack.zip. Android caps aliases at 4000, so only the named set is declared;
+variant images remain selectable in the picker, but use the Wurst default as a home icon:
 
   * res/mipmap-nodpi/home_icon_<key>.png   - the icon, copied from the pack
   * AndroidManifest.xml                     - one disabled activity-alias per icon
@@ -33,14 +34,16 @@ BLOCK_END = "        <activity\n"  # first activity element after the alias bloc
 
 DEFAULT_ALIAS = """        <!-- Home-screen icon choices. Exactly one launcher entry is enabled at a time.
              HomeScreenIcon enables the one matching the picked logo; the rest are
-             generated below by tools/generate_home_icon_aliases.py. -->
+             generated below by tools/generate_home_icon_aliases.py. Android caps aliases at
+             4000; only the named set is declared. The variant images remain selectable
+             as profile logos and fall back to the default Wurst home icon. -->
         <activity-alias
             android:name="com.endiq.turtlelauncher.HomeIconDefault"
             android:enabled="true"
             android:exported="true"
-            android:icon="@mipmap/home_icon_0018_original_moonrise_stars"
-            android:roundIcon="@mipmap/home_icon_0018_original_moonrise_stars"
-            android:label="Turtle Launcher"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:label="Wurst Launcher"
             android:targetActivity="com.endiq.turtlelauncher.ui.activity.SplashActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -56,7 +59,7 @@ def alias_xml(key: str) -> str:
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/{PREFIX_RES}{key}"
-            android:label="Turtle Launcher"
+            android:label="Wurst Launcher"
             android:targetActivity="com.endiq.turtlelauncher.ui.activity.SplashActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -68,12 +71,15 @@ def alias_xml(key: str) -> str:
 
 def main() -> None:
     with zipfile.ZipFile(PACK) as z:
-        names = sorted(n for n in z.namelist() if n.lower().endswith(".png"))
+        names = sorted(n for n in z.namelist() if n.lower().endswith(".png")
+                       and not n.startswith("variant-"))
         for n in names:
             if not re.fullmatch(r"[a-z0-9_-]+\.png", n):
                 raise SystemExit(f"Logo name is not a valid resource name: {n}")
 
         keys = [n[:-4].replace("-", "_") for n in names]
+        if len(keys) + 1 >= 4000:
+            raise SystemExit("Too many home icon aliases for Android (limit: 4000)")
         if len(set(keys)) != len(keys):
             raise SystemExit("Two logo names map to the same resource name")
 

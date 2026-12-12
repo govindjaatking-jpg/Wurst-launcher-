@@ -2,6 +2,7 @@
 """Check the universal release APK's native ABIs and Java-8 guest bootstrap."""
 import hashlib
 import io
+import json
 import struct
 import sys
 import zipfile
@@ -21,6 +22,15 @@ if not paths:
 for path in paths:
     with zipfile.ZipFile(path) as apk:
         names = apk.namelist()
+        assert path.name == "WurstLauncher-4.apk", f"Unexpected release filename: {path.name}"
+        manifest = apk.read("AndroidManifest.xml")
+        assert b"Wurst Launcher" in manifest or "Wurst Launcher".encode("utf-16le") in manifest, "Compiled manifest does not identify Wurst Launcher"
+        assert b"com.endiq.turtlelauncher" in manifest or "com.endiq.turtlelauncher".encode("utf-16le") in manifest, "Android package identity changed"
+        controls = json.loads(apk.read("assets/default.json"))
+        assert controls["mControlInfoDataList"]["name"] == "Mojo", "APK does not ship Mojo controls"
+        assert controls["mControlInfoDataList"]["author"] == "Wurst Launcher"
+        assert "assets/turtle_control_presets/legacy-default.json" in names, "Missing safe migration reference"
+        assert "classes.dex" in names, "APK has no Android code"
         for abi, (elf_class, machine) in abis.items():
             for library in libraries:
                 name = f"lib/{abi}/{library}"
@@ -51,4 +61,4 @@ for path in paths:
             glfw = jar.read("org/lwjgl/glfw/GLFW.class")
             assert struct.unpack_from(">H", glfw, 6)[0] <= 52, "Idle overlay needs Java newer than 8"
             assert apk.read("assets/components/lwjgl-performance/version").decode().strip() == hashlib.sha256(glfw).hexdigest()
-    print(f"APK packaging passed: {path.name}; all four ABIs, SDK/shared STL, renderers, dialogs, Java-8 bootstrap, bundled Horizon engine")
+    print(f"APK packaging passed: {path.name}; Wurst branding and Mojo controls, all four ABIs, SDK/shared STL, renderers, dialogs, Java-8 bootstrap, bundled Horizon engine")

@@ -7,18 +7,18 @@ import org.junit.Test
 class MiuixThemeAndSpringTest {
 
     @Test
-    fun darkColorSchemeMatchesMidnightAuroraPalette() {
+    fun darkColorSchemeMatchesWurstEmberPalette() {
         val dark = MiuixTheme.DarkColorScheme
 
-        // Midnight Aurora: luminous teal primary, violet secondary, midnight-blue surfaces.
-        assertEquals(0xFF00E5C4.toInt(), dark.primary)
-        assertEquals(0xFF06231E.toInt(), dark.onPrimary)
-        assertEquals(0xFF101A2E.toInt(), dark.surface)
-        assertEquals(0xFF101A2E.toInt(), dark.surfaceContainer)
-        assertEquals(0xFF241D4D.toInt(), dark.secondaryContainer)
-        assertEquals(0xFF1C2A40.toInt(), dark.tertiaryContainer)
-        assertEquals(0xFFC9C0F8.toInt(), dark.onTertiaryContainer)
-        assertEquals(0xFF7B8AA3.toInt(), dark.onBackgroundVariant)
+        // Wurst Ember: vivid orange primary, amber secondary and warm charcoal surfaces.
+        assertEquals(0xFFFF6B35.toInt(), dark.primary)
+        assertEquals(0xFF1A100D.toInt(), dark.onPrimary)
+        assertEquals(0xFF201820.toInt(), dark.surface)
+        assertEquals(0xFF201820.toInt(), dark.surfaceContainer)
+        assertEquals(0xFF48291F.toInt(), dark.secondaryContainer)
+        assertEquals(0xFF36232A.toInt(), dark.tertiaryContainer)
+        assertEquals(0xFFFFD99A.toInt(), dark.onTertiaryContainer)
+        assertEquals(0xFFC2A6A3.toInt(), dark.onBackgroundVariant)
 
         // Dark-only launcher: the scheme is dark regardless of the device configuration,
         // so programmatically drawn surfaces can never fall back to a light palette.

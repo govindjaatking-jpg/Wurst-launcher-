@@ -654,7 +654,7 @@ class FriendsFragment : FragmentWithAnim(R.layout.fragment_friends) {
     private fun copyToClipboard(text: String) {
         runCatching {
             val clipboard = requireContext().getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-            clipboard.setPrimaryClip(ClipData.newPlainText("Turtle Launcher", text))
+            clipboard.setPrimaryClip(ClipData.newPlainText("Wurst Launcher", text))
             toast(getString(R.string.social_copied))
         }.onFailure { error -> toast(error.message ?: "") }
     }
